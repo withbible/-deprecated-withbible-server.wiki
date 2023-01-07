@@ -2,7 +2,7 @@
 
 - [x] 인증 API (세션방식)
 - [x] 자동로그인 (90일의 maxAge 부여)
-- [x] 퀴즈 Operation 및 Interaction API
+- [x] 퀴즈 Operation API 및 Interaction API
 - [x] 퀴즈검색 API (`SQL LIKE 연산자`)
 - [x] 리더보드 Operation API (페이징)
 - [x] 퀴즈기록 Operation API (페이징) 및 Interaction API
