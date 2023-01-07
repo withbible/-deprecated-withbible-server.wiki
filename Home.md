@@ -5,7 +5,7 @@
 - [x] 퀴즈 Operation 및 Interaction API
 - [x] 퀴즈검색 API (`SQL LIKE 연산자`)
 - [x] 리더보드 Operation API (페이징)
-- [x] 퀴즈기록 Operation API (페이징) 및 Interaction
+- [x] 퀴즈기록 Operation API (페이징) 및 Interaction API
 - [ ] 인증회복수단 (`sendgrid/mail`)
 - [ ] 퀴즈집계 Operation API
 
