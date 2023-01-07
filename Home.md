@@ -34,5 +34,5 @@
 
 ### `MariaDB` 데이터베이스 활용
 
-- [x] 테이블 간 행트리거 활용 ([자세한 설명 확인하기](https://www.erdcloud.com/p/vzY38iExRFRMcLYNv))
-- [x] 챕터일련번호채번-퀴즈등록-선택지등록의 일련과정 트랜잭션 활용 ([관련 코드 확인하기](https://github.com/WithBible/withbible-server/blob/main/src/Quiz/service.js#L19-L45))
+- [x] 테이블 간 행트리거 ([자세한 설명 확인하기](https://www.erdcloud.com/p/vzY38iExRFRMcLYNv))
+- [x] 챕터일련번호채번-퀴즈등록-선택지등록의 일련과정 트랜잭션 ([관련 코드 확인하기](https://github.com/WithBible/withbible-server/blob/main/src/Quiz/service.js#L19-L45))
