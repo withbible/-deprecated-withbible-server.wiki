@@ -7,7 +7,7 @@
 ### HTTP 헤더 규칙
 
 - [x] Content-Type을 제공하는가
-- [ ] Idempotent(멱등성)한 Post 요청에 Content-Location를 제공하는가 
+- [ ] Idempotent한 Post 요청에 Content-Location 응답헤더 혹은 링크필드(HATEOAS)를 제공하는가 
 - [ ] 페이징 처리시, Link 응답헤더 혹은 링크필드(HATEOAS)를 제공하는가
 - [ ] 비정상적인 요청시, 429 응답과 Retry-After 응답헤더를 제공하는가
 
