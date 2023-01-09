@@ -7,8 +7,9 @@
 ### HTTP 헤더 규칙
 
 - [x] Content-Type을 제공하는가
-- [ ] Idempotent한 Post 요청에 Content-Location 응답헤더 혹은 링크필드(HATEOAS)를 제공하는가 
-- [ ] 페이징 처리시, Link 응답헤더 혹은 링크필드(HATEOAS)를 제공하는가
+- [ ] 리소스의 상태전이 가능성 있는 API에 링크필드(HATEOAS)를 제공하는가
+    - 동일한 path에 Interaction이 있는가
+    - 페이징 처리중인가
 - [ ] 비정상적인 요청시, 429 응답과 Retry-After 응답헤더를 제공하는가
 
 ### HTTP status 규칙
