@@ -1,4 +1,4 @@
-### API 구현
+### API
 
 - [x] 인증 API (세션방식)
 - [x] 자동로그인 (90일의 maxAge 부여)
@@ -10,25 +10,27 @@
 - [ ] 퀴즈집계 Operation API
 - [ ] 금월 퀴즈등록수 웹푸시 알림
 
-### 보안 적용
+### 보안
 
 - [x] 인증정보 암호화 (`Basic 토큰`)
 - [x] 비밀번호 해쉬 (`bcrypt`)
 - [x] HTTPS(TLS) 인증서 자동발급 (`cloudtype` 플랫폼 지원)
 
-### `express` 프레임워크 활용
+### 서버개발
 
 - [x] 세션저장 (세션당 json파일 저장)
 - [x] 만료된 세션소거 (워커 프로세스가 1시간단위로 소거)
 - [x] 로깅 (HTTP통신: `morgan`, 앱내부: `winston`)
 - [x] cors 허용범위 대상 선정
 
-### 서버관리 적용
+### 서버운영
 
-- [ ] 모니터링 (Datadog)
-- [ ] 부하테스트
+- [x] 클라우드 환경 배포 (리소스: `공유 CPU`, `512MB 메모리`, `2GB 디스크`)
+- [x] 도메인 연결 (`cloudtype` 플랫폼 지원)
+- [ ] 모니터링 (`Datadog`)
+- [ ] 부하테스트 (미정)
 
-### `MariaDB` 데이터베이스 활용
+### 데이터베이스
 
 - [x] 테이블 간 행트리거 ([자세한 설명 확인하기](https://www.erdcloud.com/p/vzY38iExRFRMcLYNv))
-- [x] 챕터일련번호채번-퀴즈등록-선택지등록의 일련과정 트랜잭션 ([관련 코드 확인하기](https://github.com/WithBible/withbible-server/blob/main/src/Quiz/service.js#L19-L45))
+- [x] `챕터일련번호채번`-`퀴즈등록`-`선택지등록`의 일련과정 트랜잭션 ([관련 코드 확인하기](https://github.com/WithBible/withbible-server/blob/main/src/Quiz/service.js#L19-L45))
