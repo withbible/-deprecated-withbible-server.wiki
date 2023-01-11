@@ -8,12 +8,13 @@
 - [x] 퀴즈기록 Operation API (페이징) 및 Interaction API
 - [ ] 인증회복수단 (`sendgrid/mail`)
 - [ ] 퀴즈집계 Operation API
+- [ ] 금월 퀴즈등록수 웹푸시 알림
 
 ### 보안 적용
 
 - [x] 인증정보 암호화 (`Basic 토큰`)
 - [x] 비밀번호 해쉬 (`bcrypt`)
-- [ ] SSL 통신
+- [x] HTTPS(TLS) 인증서 자동발급 (`cloudtype` 플랫폼 지원)
 
 ### `express` 프레임워크 활용
 
@@ -24,7 +25,7 @@
 
 ### 서버관리 적용
 
-- [ ] 모니터링
+- [ ] 모니터링 (Datadog)
 - [ ] 부하테스트
 
 ### `MariaDB` 데이터베이스 활용
