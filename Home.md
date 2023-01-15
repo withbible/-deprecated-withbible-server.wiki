@@ -14,7 +14,8 @@
 
 - [x] 인증정보 암호화 (`Basic 토큰`)
 - [x] 비밀번호 해쉬 (`bcrypt`)
-- [x] HTTPS(TLS) 인증서 자동발급 (`cloudtype` 플랫폼 지원)
+- [x] 클라우드 환경 HTTPS(TLS) 인증서 자동발급 (`cloudtype` 플랫폼 지원)
+- [ ] 로컬 환경 HTTPS(TLS) 인증서 자동갱신 (`mkcert`)
 
 ### 서버개발
 
