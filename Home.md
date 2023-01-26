@@ -7,7 +7,7 @@
 - [x] 리더보드 Operation API (페이징)
 - [x] 퀴즈기록 Operation API (페이징) 및 Interaction API
 - [ ] 인증회복수단 (`sendgrid/mail`)
-- [ ] 퀴즈집계 Operation API
+- [x] 퀴즈집계 Operation API
 - [x] 전월 퀴즈등록수 웹푸시 알림 자동화(`node-cron`, `fcm`)
 
 ### 보안
@@ -33,7 +33,7 @@
 
 ### 테스트
 
-- [ ] 성능테스트 (성능분석: `clinic.js`, 부하테스트: `artillery`)
+- [x] 성능테스트 (성능분석: `clinic.js`, 부하테스트: `artillery`)
 - [ ] 기능테스트 (수동테스트: `Postman`, 자동테스트: 미정)
 - [ ] 보안테스트
 
