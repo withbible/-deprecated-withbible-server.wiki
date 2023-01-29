@@ -39,5 +39,12 @@
 
 ### 데이터베이스
 
-- [x] 테이블 간 행트리거 ([자세한 설명 확인하기](https://www.erdcloud.com/p/vzY38iExRFRMcLYNv))
-- [x] `챕터일련번호채번`-`퀴즈등록`-`선택지등록`의 일련과정 트랜잭션 ([관련 코드 확인하기](https://github.com/WithBible/withbible-server/blob/main/src/Quiz/service.js#L19-L45))
+- [x] 테이블 간 행트리거
+  > [자세한 설명 확인하기](https://www.erdcloud.com/p/vzY38iExRFRMcLYNv)
+- [x] `챕터일련번호채번`-`퀴즈등록`-`선택지등록`의 일련과정 트랜잭션
+  > [관련 코드 확인하기](https://github.com/WithBible/withbible-server/blob/main/src/Quiz/service.js#L19-L45)
+
+### 자동화
+
+- [x] 퀴즈 카테고리 자동분류 시스템 (모델 정확도: `36.25%`)
+  > [코드 확인하기](https://colab.research.google.com/drive/13kv_-sjqeKHmDx1JuMasDd8mVJKW5o8Q#scrollTo=h0Uo9cPDBeWD)
