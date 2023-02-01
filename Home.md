@@ -9,7 +9,7 @@
 - [x] 리더보드 Operation API (페이징)
 - [x] 퀴즈기록 Operation API (페이징) 및 Interaction API
 - [x] 전월 퀴즈등록수 웹푸시 알림 자동화(`node-cron`, `fcm`)
-- [x] 퀴즈기록 Interaction 이후, 평균 맞힌갯수 실시간 차트 트리거 (`pusher`: 요청 20만건 초과시 서비스 불가)
+- [x] 퀴즈기록 Interaction 이후, 평균 맞힌갯수 실시간 차트 트리거 (`Pusher`: 요청 20만건 초과시 서비스 불가)
 
 ### 보안
 
