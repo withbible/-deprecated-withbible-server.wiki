@@ -17,7 +17,8 @@
 - [x] 비밀번호 해쉬 (`bcrypt`)
 - [x] 클라우드 환경 HTTPS(TLS) 인증서 자동발급 (`cloudtype` 플랫폼 지원)
 - [ ] 로컬 환경 HTTPS(TLS) 인증서 자동갱신 (`mkcert`: `2023-04-25` 만료)
-- [x] 민감한 파일 `private repo`에서 관리 (`현재 repo` → `private repo` 접근 토큰:`2023-02-16` 만료)
+- [x] 민감한 파일 `private repo`에서 관리
+  > `public repo` → `private repo` 접근 토큰:`2023-02-16` 만료
 
 ### 서버개발
 
@@ -29,8 +30,11 @@
 ### 서버운영
 
 - [x] 클라우드 환경 배포 (리소스: `공유 CPU`, `512MB 메모리`, `2GB 디스크`)
-- [x] 자동배포 (`cloudtype` → `Github` 접근 토큰: `2023-02-17` 만료)
+- [x] 자동배포 
+  > `cloudtype` → `Github` 접근 토큰: `2023-02-17` 만료
 - [x] 도메인 연결 (`cloudtype` 플랫폼 지원)
+- [ ] 모니터링 (WAS: `Sentry`, DBMS: 문제시 로그확인)
+  > `Sentry` 서비스는 `2023-02-15` 이후 무료 trial 변경시 지속적으로 도입할지 결정
 
 ### 테스트
 
