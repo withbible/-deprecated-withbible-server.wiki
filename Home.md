@@ -17,9 +17,10 @@
 - [x] 인증정보 암호화 (`Basic 인증`)
 - [x] 비밀번호 해쉬 (`bcrypt`)
 - [x] 클라우드 환경 HTTPS(TLS) 인증서 자동발급 (`cloudtype` 플랫폼 지원)
-- [ ] 로컬 환경 HTTPS(TLS) 인증서 자동갱신 (`mkcert`: `2023-04-25` 만료)
+- [ ] 로컬 환경 HTTPS(TLS) 인증서 자동갱신
+  > `mkcert`: `2023-04-25` 만료
 - [x] 민감한 설정 파일 `private repo`에서 관리
-  > `public repo` → `private repo` 접근 토큰:`2023-05-11` 만료
+  > `public repo` → `private repo` 접근 토큰: `2023-05-11` 만료
 - [ ] 사용자 약관
 
 ### 서버개발
