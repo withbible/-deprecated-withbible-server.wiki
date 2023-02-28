@@ -3,13 +3,13 @@
 - [x] 인증 API (세션방식)
   - [x] 자동로그인 (90일의 maxAge 부여)
 - [ ] 인증회복수단 (`sendgrid/mail`)
-- [x] 퀴즈 Operation API 및 Interaction API
+- [x] 퀴즈 읽기 API 및 쓰기 API
   - [x] 퀴즈검색 API (`SQL LIKE 연산자`)
   - [x] 월별 퀴즈등록수 Operation API
-- [x] 리더보드 Operation API (페이징)
-- [x] 퀴즈기록 Operation API (페이징) 및 Interaction API
+- [x] 리더보드 읽기 API (페이징)
+- [x] 퀴즈기록 읽기 API (페이징) 및 쓰기 API
 - [x] 전월 퀴즈등록수 웹푸시 알림 자동화(`node-cron`, `fcm`)
-- [x] 퀴즈기록 Interaction 이후, 평균 맞힌갯수 실시간 차트 트리거 (`Pusher Channels`)
+- [x] 퀴즈기록 쓰기 이후, 평균 맞힌갯수 실시간 차트 트리거 (`Pusher Channels`)
   > 요청 20만건 초과 시 서비스 불가
 
 ### 보안
