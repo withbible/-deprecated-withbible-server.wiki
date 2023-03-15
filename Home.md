@@ -52,5 +52,5 @@
 
 ### 자동화
 
-- [x] 퀴즈 카테고리 자동분류 시스템 (모델 정확도: `36.25%`)
+- [x] 퀴즈 카테고리 자동분류 시스템 (모델 정확도: `43.75%`)
   > [_코드 확인하기_](https://colab.research.google.com/drive/13kv_-sjqeKHmDx1JuMasDd8mVJKW5o8Q#scrollTo=h0Uo9cPDBeWD)
