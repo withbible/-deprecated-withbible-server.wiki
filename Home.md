@@ -1,7 +1,6 @@
 ### API
 
 - [x] 인증 API (세션방식)
-  - [x] 자동로그인 (90일의 maxAge 부여)
 - [ ] 인증회복수단 (`sendgrid/mail`)
 - [x] 퀴즈 읽기 API 및 쓰기 API (관리자)
 - [x] 퀴즈검색 API (`SQL LIKE 연산자`)
@@ -21,6 +20,7 @@
 - [x] 민감한 설정 파일 `private repo`에서 관리
   > _`public repo` → `private repo` 접근 토큰: `2023-05-13` 만료_
 - [ ] 사용자 약관
+- [ ] [세션 설계](https://github.com/WithBible/withbible-server/wiki/%EC%84%B8%EC%85%98-%EC%84%A4%EA%B3%84)
 
 ### 서버개발
 
