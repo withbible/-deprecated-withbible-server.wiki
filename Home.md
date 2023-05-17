@@ -18,7 +18,7 @@
 - [ ] 로컬 환경 HTTPS(TLS) 인증서 자동갱신
   > _`mkcert`: `2025-04-25` 만료_
 - [x] 민감한 설정 파일 `private repo`에서 관리
-  > _`public repo` → `private repo` 접근 토큰: `2023-05-13` 만료_
+  > _`public repo` → `private repo` 접근 토큰: `2023-08-15` 만료 (90일 단위로 수동 갱신)_
 - [ ] 사용자 약관
 - [ ] [세션 설계](https://github.com/WithBible/withbible-server/wiki/%EC%84%B8%EC%85%98-%EC%84%A4%EA%B3%84)
 
