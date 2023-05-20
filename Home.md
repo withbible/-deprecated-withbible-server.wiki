@@ -22,7 +22,7 @@
   > _`public repo` → `private repo` 접근 토큰: `2023-08-15` 만료_
   >
   > _90일 단위로 수동 갱신_
-- [ ] 사용자 약관
+- [ ] 이용약관 관리
 - [ ] [_세션 설계 확인하기_](https://github.com/WithBible/withbible-server/wiki/%EC%84%B8%EC%85%98-%EC%84%A4%EA%B3%84)
 
 ### 서버운영
@@ -42,6 +42,10 @@
 - [x] 도메인 연결 (`cloudtype` 플랫폼 지원)
 - [x] 로깅 (HTTP통신: `morgan`, 앱내부: `winston`)
 - [x] 모니터링 (WAS: `Sentry`, DBMS: 문제시 로그확인)
+- [x] 테스트 (부하테스트: `Artillery`, 성능테스트: `Clinic.js`)
+  > [_부하테스트 시나리오 확인하기_](https://github.com/WithBible/withbible-server/blob/main/test/scenarios/quiz.yml)
+  > 
+  > [_부하테스트로 발견한 이슈 및 해결과정 확인하기_](https://github.com/WithBible/withbible-server/issues/4)
 
 ### 자동화
 
