@@ -35,21 +35,21 @@
 
 ### 서버운영
 
-- [x] 클라우드 환경(`swyg`) 배포
-  > _- 웹서버: `swyg`_
+- [x] 클라우드 환경 배포
+  > _- 웹서버: `SWYG(스위그)`_
   > 
   > _- WAS, 세션저장소: `cloudtype` (리소스: `공유 CPU`, `512MB 메모리`, `2GB 디스크`)_
   >
   > _- DBMS: `PlanetScale` (리소스: `5GB 디스크`)_
 - [x] 웹서버 수동배포 
-  > _배포요청 → `swyg` 관리자측 응답_
+  > _배포요청 → `SWYG(스위그)` 관리자측 응답_
 - [x] WAS 자동배포 
   > _`cloudtype` → `Github` 접근 토큰: `2023-08-15` 만료_
   >
   > _90일 단위로 수동갱신_
 - [x] 도메인 연결 (`cloudtype` 플랫폼 지원)
 - [x] 로깅 (HTTP통신: `morgan`, 앱내부: `winston`)
-- [x] 모니터링 (WAS: `Sentry`, DBMS: 문제시 로그확인)
+- [x] 모니터링 (WAS: `Sentry`, DBMS: `문제시 InnoDB 로그확인`)
 - [x] 테스트 (부하테스트: `Artillery`, 성능테스트: `Clinic.js`)
   > [_부하테스트 시나리오 확인하기_](https://github.com/WithBible/withbible-server/blob/main/test/scenarios/quiz.yml)
   > 
