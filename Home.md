@@ -2,13 +2,18 @@
 
 - [x] 인증 API (세션방식)
 - [ ] 인증회복수단 (`sendgrid/mail`)
-- [x] 퀴즈 읽기 API 및 쓰기 API (관리자)
+- [x] 퀴즈 읽기 API
+- [x] 퀴즈 쓰기 API (관리자)
 - [x] 퀴즈검색 API (`SQL LIKE 연산자`)
 - [x] 리더보드 및 퀴즈기록목록 읽기 API (페이징)
-- [x] 퀴즈기록 읽기 API 및 쓰기 API
-- [x] 전월 퀴즈등록수 웹푸시 알림 자동화(`node-cron`, `fcm`)
+- [x] 퀴즈기록 읽기 및 쓰기 API
 - [x] 퀴즈기록 쓰기 이후, 평균 맞힌갯수 실시간 차트 트리거 (`Pusher Channels` (리소스: `요청 20만건 제한`))
 - [x] 스토리지 연결여부 재요청 전략
+  > _- 총 5회 재요청_
+  >
+  > _- DBMS: 회당 재요청 시간(s) 지수단위로 증가_
+  > 
+  > _- 세션저장소: 실시간_
 
 ### 보안
 
@@ -21,7 +26,9 @@
 - [x] 민감한 설정 파일 `private repo`에서 관리
   > _`public repo` → `private repo` 접근 토큰: `2023-08-15` 만료_
   >
-  > _90일 단위로 수동 갱신_
+  > _- `Bearer 인증`_
+  >
+  > _- 90일 단위로 수동갱신_
 - [ ] 이용약관 관리
 - [ ] [_세션 설계 확인하기_](https://github.com/WithBible/withbible-server/wiki/%EC%84%B8%EC%85%98-%EC%84%A4%EA%B3%84)
 
@@ -38,7 +45,7 @@
 - [x] WAS 자동배포 
   > _`cloudtype` → `Github` 접근 토큰: `2023-08-15` 만료_
   >
-  > _90일 단위로 수동 갱신_
+  > _90일 단위로 수동갱신_
 - [x] 도메인 연결 (`cloudtype` 플랫폼 지원)
 - [x] 로깅 (HTTP통신: `morgan`, 앱내부: `winston`)
 - [x] 모니터링 (WAS: `Sentry`, DBMS: 문제시 로그확인)
@@ -49,5 +56,6 @@
 
 ### 자동화
 
+- [x] 전월 퀴즈등록수 푸시알림 배치기능 (`node-cron`, `fcm`)
 - [x] 퀴즈 카테고리 자동분류 시스템 (모델 정확도: `43.75%`)
   > [_코드 확인하기_](https://colab.research.google.com/drive/13kv_-sjqeKHmDx1JuMasDd8mVJKW5o8Q#scrollTo=h0Uo9cPDBeWD)
