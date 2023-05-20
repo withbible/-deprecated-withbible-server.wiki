@@ -7,8 +7,7 @@
 - [x] 리더보드 및 퀴즈기록목록 읽기 API (페이징)
 - [x] 퀴즈기록 읽기 API 및 쓰기 API
 - [x] 전월 퀴즈등록수 웹푸시 알림 자동화(`node-cron`, `fcm`)
-- [x] 퀴즈기록 쓰기 이후, 평균 맞힌갯수 실시간 차트 트리거 (`Pusher Channels`)
-  > _요청 20만건 초과 시 서비스 불가_
+- [x] 퀴즈기록 쓰기 이후, 평균 맞힌갯수 실시간 차트 트리거 (`Pusher Channels` (리소스: `요청 20만건 제한`))
 - [x] 스토리지 연결여부 재요청 전략
 
 ### 보안
@@ -24,16 +23,16 @@
   >
   > _90일 단위로 수동 갱신_
 - [ ] 사용자 약관
-- [ ] [_세션 설계_](https://github.com/WithBible/withbible-server/wiki/%EC%84%B8%EC%85%98-%EC%84%A4%EA%B3%84)
+- [ ] [_세션 설계 확인하기_](https://github.com/WithBible/withbible-server/wiki/%EC%84%B8%EC%85%98-%EC%84%A4%EA%B3%84)
 
 ### 서버운영
 
 - [x] 클라우드 환경(`swyg`) 배포
-  > _웹서버: `swyg`_
+  > _- 웹서버: `swyg`_
   > 
-  > _WAS, 세션저장소: `cloudtype` (리소스: `공유 CPU`, `512MB 메모리`, `2GB 디스크`)_
+  > _- WAS, 세션저장소: `cloudtype` (리소스: `공유 CPU`, `512MB 메모리`, `2GB 디스크`)_
   >
-  > _DBMS: `PlanetScale` (리소스: `5GB 디스크`)_
+  > _- DBMS: `PlanetScale` (리소스: `5GB 디스크`)_
 - [x] 웹서버 수동배포 
   > _배포요청 → `swyg` 관리자측 응답_
 - [x] WAS 자동배포 
