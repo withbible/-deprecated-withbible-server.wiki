@@ -20,6 +20,6 @@
 
 
 ***
-[RESTful API 설계 가이드](https://sanghaklee.tistory.com/57)
+[_RESTful API 설계 가이드_](https://sanghaklee.tistory.com/57)
 
-[RESTful API 관점에서 바라보는 HTTP 상태코드](https://sanghaklee.tistory.com/61)
+[_RESTful API 관점에서 바라보는 HTTP 상태코드_](https://sanghaklee.tistory.com/61)
