@@ -9,12 +9,8 @@
 - [x] 퀴즈기록 읽기 및 쓰기 API
 - [x] 퀴즈기록 쓰기 이후, 평균 맞힌개수 데이터 실시간 응답 트리거 (실시간 차트 변경)
   > _`Pusher Channels` (리소스: `요청 20만건 제한`)_
-- [x] 스토리지 연결여부 재요청 전략
-  > _총 5회 재요청_
-  >
-  > _- DBMS: 회당 재요청 시간(s) 지수단위로 증가_
-  > 
-  > _- 세션저장소: 실시간_
+- [x] 써드파티 연결여부 재요청 전략
+  > [_코드 확인하기_](https://github.com/WithBible/withbible-server/blob/main/src/configs/database.js#L25-L46)
 
 ### 보안
 
@@ -51,9 +47,8 @@
 - [x] 로깅 (HTTP통신: `morgan`, 앱내부: `winston`)
 - [x] 모니터링 (WAS: `Sentry`, DBMS: `문제시 InnoDB 로그확인`)
 - [x] 테스트 (부하테스트: `Artillery`, 성능테스트: `Clinic.js`)
-  > [_부하테스트 시나리오 확인하기_](https://github.com/WithBible/withbible-server/blob/main/test/scenarios/quiz.yml)
-  > 
   > [_부하테스트로 발견한 이슈 및 해결과정 확인하기_](https://github.com/WithBible/withbible-server/issues/4)
+- [ ] 써드파티 플랫폼 통일 (`fcm` → `Pusher Beams`)
 
 ### 자동화
 
