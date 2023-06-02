@@ -48,10 +48,9 @@
 - [x] 모니터링 (WAS: `Sentry`, DBMS: `문제시 InnoDB 로그확인`)
 - [x] 테스트 (부하테스트: `Artillery`, 성능테스트: `Clinic.js`)
   > [_부하테스트로 발견한 이슈 및 해결과정 확인하기_](https://github.com/WithBible/withbible-server/issues/4)
-- [ ] 써드파티 플랫폼 통일 (`fcm` → `Pusher Beams`)
 
 ### 자동화
 
-- [x] 전월 퀴즈등록수 푸시알림 배치기능 (`node-cron`, `fcm`)
+- [x] 전월 퀴즈등록수 푸시알림 배치기능 (`node-cron`, `Pusher Beams`)
 - [x] 퀴즈 카테고리 자동분류 시스템 (모델 정확도: `43.75%`)
   > [_코드 확인하기_](https://colab.research.google.com/drive/13kv_-sjqeKHmDx1JuMasDd8mVJKW5o8Q#scrollTo=h0Uo9cPDBeWD)
