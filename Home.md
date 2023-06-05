@@ -58,7 +58,7 @@
 
 - [x] 전월 퀴즈등록수 푸시알림 배치기능 (`node-cron`, `Pusher Beams`)
   ```
-  Pusher Beams: (리소스: 1,000 connections)
+  Pusher Beams: (리소스: 5,000 devices)
   ```
 - [x] 기계학습 기반 퀴즈 카테고리 자동분류 시스템 (모델 정확도: `43.75%`)
   - [_코드 확인하기_](https://colab.research.google.com/drive/13kv_-sjqeKHmDx1JuMasDd8mVJKW5o8Q#scrollTo=h0Uo9cPDBeWD)
