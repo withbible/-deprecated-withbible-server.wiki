@@ -17,7 +17,7 @@
   ```
 - [x] 민감한 설정 파일 `private repo`에서 관리
   ```
-  - public repo → private repo 접근 토큰 2023-08-15 만료 (90일 단위로 수동갱신)
+  - public repo → private repo 접근 토큰 2023-11-05 만료 (90일 단위로 수동갱신)
   - Bearer 인증
   ```
 - [x] 클라우드 환경
@@ -30,7 +30,7 @@
   ```
   웹서버 수동배포: 배포요청 → SWYG(스위그) 관리자측 승인
   WAS 자동배포: 
-  - cloudtype → Github 접근 토큰 2023-08-15 만료 (90일 단위로 수동갱신)
+  - cloudtype → Github 접근 토큰 2023-11-05 만료 (90일 단위로 수동갱신)
   ```
 - [x] 전월 퀴즈등록수 푸시알림 배치작업 (`node-cron`, `Pusher Beams`)
   ```
