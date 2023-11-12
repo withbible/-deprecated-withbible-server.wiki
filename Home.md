@@ -28,7 +28,9 @@
   ```
 - [x] 배포
   ```
-  웹서버 수동배포: 배포요청 → SWYG(스위그) 관리자측 승인
+  웹서버 수동배포: 
+  - 배포요청 → SWYG(스위그) 관리자측 승인
+
   WAS 자동배포: 
   - Personal access token (cloudtype → Github repo)
   ```
